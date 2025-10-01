@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy Birthday Lara 🎉</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Comic Sans MS', cursive, sans-serif;
+      background: linear-gradient(135deg, #ffb6c1, #ffe6f2);
+    }
+
+    section {
+      display: none;
+      min-height: 100vh;
+      padding: 20px;
+      box-sizing: border-box;
+    }
+
+    section.active {
+      display: block;
+    }
+
+    .center {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      height: 100vh;
+      text-align: center;
+    }
+
+    .gift, .cake {
+      width: 200px;
+      cursor: pointer;
+      transition: transform 0.3s;
+    }
+
+    .gift:hover, .cake:hover {
+      transform: scale(1.1);
+    }
+
+    h1 {
+      color: #e63946;
+      text-shadow: 1px 1px #fff;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .photo {
+      background: white;
+      border: 4px solid pink;
+      border-radius: 12px;
+      padding: 8px;
+      text-align: center;
+      box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+      transition: transform 0.3s;
+    }
+
+    .photo:hover {
+      transform: scale(1.05);
+    }
+
+    .photo img {
+      width: 100%;
+      border-radius: 8px;
+    }
+
+    .container {
+      display: grid;
+      grid-template-columns: 1fr 2fr;
+      gap: 20px;
+      max-width: 1000px;
+      margin: auto;
+      align-items: start;
+    }
+
+    .message {
+      background: #fff;
+      border: 4px solid pink;
+      border-radius: 15px;
+      padding: 25px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+    }
+
+    .message h1 {
+      color: #e63946;
+      margin-bottom: 15px;
+    }
+
+    .message p {
+      color: #444;
+      line-height: 1.6em;
+      text-align: justify;
+    }
+
+    .nav {
+      text-align: center;
+      margin-top: 30px;
+    }
+
+    .nav button {
+      background: #ff4d6d;
+      color: white;
+      padding: 12px 20px;
+      border: none;
+      border-radius: 8px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
+      margin: 0 10px;
+    }
+
+    .nav button:hover {
+      background: #e63946;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Halaman 1: Kado -->
+  <section id="page1" class="active">
+    <div class="center">
+      <img src="images/kotak kado.png" alt="Gift Box" class="gift" onclick="nextPage(2)">
+      <p>(Click dong lara!)</p>
+    </div>
+  </section>
+
+  <!-- Halaman 2: Index -->
+  <section id="page2">
+    <div class="center">
+      <h1>HAPPY BIRTHDAY LARAAAAAAA!</h1>
+      <p>Klik kue nya anj 🎂</p>
+      <img src="images/cake_PNG13113.png" alt="Birthday Cake" class="cake" onclick="nextPage(3)">
+    </div>
+  </section>
+
+  <!-- Halaman 3: Galeri -->
+  <section id="page3">
+    <h1 style="text-align:center;">🎀 Galeri Kenangan Kita 🎀</h1>
+    <div class="gallery">
+      <div class="photo"><img src="images/1.jpeg" alt="Kenangan 1"></div>
+      <div class="photo"><img src="images/2.jpeg" alt="Kenangan 2"></div>
+      <div class="photo"><img src="images/3.jpeg" alt="Kenangan 3"></div>
+      <div class="photo"><img src="images/4.jpeg" alt="Kenangan 4"></div>
+      <div class="photo"><img src="images/5.jpeg" alt="Kenangan 5"></div>
+      <div class="photo"><img src="images/6.jpeg" alt="Kenangan 6"></div>
+      <div class="photo"><img src="images/7.jpeg" alt="Kenangan 7"></div>
+      <div class="photo"><img src="images/10.jpeg" alt="Kenangan 8"></div>
+      <div class="photo"><img src="images/9.jpeg" alt="Kenangan 9"></div>
+    </div>
+    <div class="nav">
+      <button onclick="nextPage(4)">Lanjut ke Ucapan 💌</button>
+    </div>
+  </section>
+
+  <!-- Halaman 4: Ucapan -->
+  <section id="page4">
+    <div class="container">
+      <div class="photo">
+        <img src="images/8.jpeg" alt="Kenangan Lara">
+      </div>
+      <div class="message">
+        <h1>HAPPY BIRTHDAY, MY BESTIE LARA! 🎉❤️</h1>
+        <p>
+          Happy birthday, Lara! 💕 aku gak bisa buat kata-kata lar jadi semoga kau sehat selalu ya 
+          jadi orang sukses, semoga kita tetap temanan sampai tua ya, aku mau cerita sampai aku bisa buat web ni,
+          jadi asal kau tau aku kepikiran buat web ini tu karna pas itu aku lagi berak kan tu tiba-tiba aku kepikiran buat 
+          kan kau web ni cok, semoga kau suka ya aku buat web ni susah ya anjing heheh.
+        </p>
+        <p>
+          lara kau tau pas ultah aku kau emg buat aku terharu bet cok aku gak nyangka kau seeffort itu
+          aku senang bet cok kau buat kan aku surat yang terharu sampai nangis huhuhu, jadi maksih ya untuk
+          semuanya yang udh kau kasi dan maaf lar kalo aku gak seeffort kau aku gak bisa seswet kau cok, 
+          semoga kau suka ya kado yang aku kirim tu.
+        </p>
+        <p>I love you lara. 💖</p>
+        <p>BACA SENDIRI!</p>
+      </div>
+    </div>
+    <div class="nav">
+      <button onclick="nextPage(3)">← Kembali ke Galeri</button>
+      <button onclick="nextPage(2)">Lanjut ke Home →</button>
+    </div>
+  </section>
+
+  <script>
+    function nextPage(page) {
+      var sections = document.querySelectorAll("section");
+      sections.forEach(sec => sec.classList.remove("active"));
+
+      var target = document.getElementById("page" + page);
+      if (target) target.classList.add("active");
+    }
+  </script>
+</body>
+</html>
